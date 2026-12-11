@@ -1,1 +1,2 @@
 file 2 for git course
+adding more content in file 2
